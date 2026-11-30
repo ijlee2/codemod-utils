@@ -30,20 +30,20 @@
     "test": "mt tests --quiet"
   },
   "dependencies": {
-    "@codemod-utils/files": "^4.2.1",
+    "@codemod-utils/files": "^4.2.2",
     "yargs": "^18.2.0"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.0.3",
-    "@codemod-utils/tests": "^3.5.1",
+    "@changesets/cli": "^3.1.0",
+    "@codemod-utils/tests": "^3.5.2",
     "@ijlee2-frontend-configs/changesets": "^3.0.4",
-    "@ijlee2-frontend-configs/oxlint-node": "^0.5.0",
+    "@ijlee2-frontend-configs/oxlint-node": "^0.6.0",
     "@ijlee2-frontend-configs/prettier": "^3.5.0",
     "concurrently": "^10.0.7",
-    "oxlint": "^1.93.0",
+    "oxlint": "^1.95.0",
     "prettier": "^3.10.1"
   },
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.23.0",
   "engines": {
     "node": "22.* || >= 24"
   }
