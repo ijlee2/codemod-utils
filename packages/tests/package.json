@@ -51,16 +51,16 @@
   },
   "dependencies": {
     "@sondr3/minitest": "^1.0.0",
-    "glob": "^14.0.6"
+    "glob": "^14.0.7"
   },
   "devDependencies": {
     "@shared-configs/oxlint-node": "workspace:*",
     "@shared-configs/prettier": "workspace:*",
     "@shared-configs/typescript": "workspace:*",
-    "@types/node": "^22.20.5",
+    "@types/node": "^22.20.7",
     "concurrently": "^10.0.7",
-    "oxlint": "^1.94.0",
-    "oxlint-tsgolint": "^7.0.2007",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2009",
     "prettier": "^3.10.1",
     "typescript": "^6.0.3"
   },
