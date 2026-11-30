@@ -1,5 +1,11 @@
 # @codemod-utils/files
 
+## 4.2.2
+
+### Patch Changes
+
+- [#382](https://github.com/ijlee2/codemod-utils/pull/382) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.2.1
 
 ### Patch Changes

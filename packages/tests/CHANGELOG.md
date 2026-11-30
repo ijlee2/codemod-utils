@@ -1,5 +1,11 @@
 # @codemod-utils/tests
 
+## 3.5.2
+
+### Patch Changes
+
+- [#382](https://github.com/ijlee2/codemod-utils/pull/382) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 3.5.1
 
 ### Patch Changes
