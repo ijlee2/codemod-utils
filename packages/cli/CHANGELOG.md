@@ -1,5 +1,11 @@
 # @codemod-utils/cli
 
+## 4.19.0
+
+### Minor Changes
+
+- [#385](https://github.com/ijlee2/codemod-utils/pull/385) Updated latestVersions ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.18.3
 
 ### Patch Changes

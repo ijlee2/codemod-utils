@@ -1,5 +1,11 @@
 # @codemod-utils/tests
 
+## 3.6.0
+
+### Minor Changes
+
+- [#384](https://github.com/ijlee2/codemod-utils/pull/384) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 3.5.2
 
 ### Patch Changes

@@ -1,5 +1,11 @@
 # @codemod-utils/ast-javascript
 
+## 4.5.0
+
+### Minor Changes
+
+- [#384](https://github.com/ijlee2/codemod-utils/pull/384) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 4.4.2
 
 ### Patch Changes

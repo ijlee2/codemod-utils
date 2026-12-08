@@ -1,5 +1,11 @@
 # docs-app-for-codemod-utils
 
+## 1.12.7
+
+### Patch Changes
+
+- [#384](https://github.com/ijlee2/codemod-utils/pull/384) Updated dependencies ([@ijlee2](https://github.com/ijlee2))
+
 ## 1.12.6
 
 ### Patch Changes
