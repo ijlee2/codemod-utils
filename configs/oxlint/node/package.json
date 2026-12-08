@@ -22,16 +22,16 @@
     "lint:js:fix": "oxlint --fix"
   },
   "dependencies": {
-    "@ijlee2-frontend-configs/oxlint-node": "^0.6.0"
+    "@ijlee2-frontend-configs/oxlint-node": "^0.7.0"
   },
   "devDependencies": {
     "@shared-configs/prettier": "workspace:*",
-    "concurrently": "^10.0.7",
-    "oxlint": "^1.95.0",
-    "prettier": "^3.10.1"
+    "concurrently": "^10.1.0",
+    "oxlint": "^1.97.0",
+    "prettier": "^3.10.2"
   },
   "peerDependencies": {
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009"
   },
   "peerDependenciesMeta": {
