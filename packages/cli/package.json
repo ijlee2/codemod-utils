@@ -35,14 +35,14 @@
     "@codemod-utils/blueprints": "workspace:*",
     "@codemod-utils/files": "workspace:*",
     "@codemod-utils/package-json": "workspace:*",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "devDependencies": {
     "@codemod-utils/tests": "workspace:*",
     "@shared-configs/oxlint-node": "workspace:*",
     "@shared-configs/prettier": "workspace:*",
     "@shared-configs/typescript": "workspace:*",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "@types/yargs": "^17.0.35",
     "concurrently": "^10.1.0",
     "oxlint": "^1.97.0",

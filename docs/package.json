@@ -30,7 +30,7 @@
     "@shared-configs/prettier": "workspace:*",
     "@shared-configs/stylelint": "workspace:*",
     "@shared-configs/typescript": "workspace:*",
-    "@types/node": "^22.20.7",
+    "@types/node": "^22.20.8",
     "concurrently": "^10.1.0",
     "oxc-minify": "^0.162.0",
     "oxlint": "^1.97.0",
@@ -38,7 +38,7 @@
     "prettier": "^3.10.2",
     "stylelint": "^18.2.0",
     "typescript": "^6.0.3",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitepress": "^2.0.0-alpha.21"
   },
   "engines": {
